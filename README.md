@@ -1,0 +1,49 @@
+# Logic Error Exercise: ATM Balance Tracker
+
+This exercise is about learning how to add logging to a program so that we can have an x-ray look inside it and see, what it is doing in real-time.
+
+It contains a **logic error**:
+- The program runs.
+- It does **not** crash.
+- But the result is wrong.
+
+## Files
+
+- `atm_tracker.py` - the buggy program you will debug.
+
+## How to run
+
+1. Open a terminal in this folder.
+2. Run:
+
+```bash
+python task_manager.py
+```
+
+If that fails, try using `python3` instead of `python`, run:
+
+```bash
+python3 task_manager.py
+```
+
+3. When asked, enter a deposit amount like `50`.
+4. Notice the result can look wrong (example: `$100` + `$50` becomes `$10050`).
+
+## Your debugging task
+
+Give Cursor this prompt:
+
+> Help me add logging to this program to see the what is going on when the program runs.
+
+## Why there is no "Red Wall" (stacktrace)
+
+A stacktrace usually appears when Python hits a **runtime error** (something it cannot do).
+
+In this program, Python is allowed to add strings together. For Python, `"100" + "50"` is valid and means "join these texts."
+
+So:
+- No crash
+- No stacktrace
+- Just a wrong result (logic error)
+
+That is why logging is very useful here.
