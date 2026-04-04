@@ -35,6 +35,17 @@ Give Cursor this prompt:
 
 > Help me add logging to this program to see the what is going on when the program runs.
 
+Wait for Cursor to add the logging, then run the program again.
+
+![Example of logging output](assets/logging.png)
+
+Select the output in the terminal including the log messages and add it to the Cursor chat.
+Then ask Cursor to break down the reason for the logic error using the log messages.
+
+> Now that we have logging, help me understand the reason for the logic error in the program. Break it down using simple terms.
+
+After Cursor explained you, why the logic error exists, you can ask it to fix it and run & test the program again.
+
 ## Why there is no "Red Wall" (stacktrace)
 
 A stacktrace usually appears when Python hits a **runtime error** (something it cannot do).
