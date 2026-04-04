@@ -13,21 +13,14 @@ It contains a **logic error**:
 
 ## How to run
 
-1. Open a terminal in this folder.
-2. Run:
+In Cursor, open a new Terminal and execute:
 
 ```bash
-python task_manager.py
+python3 atm_tracker.py
 ```
 
-If that fails, try using `python3` instead of `python`, run:
-
-```bash
-python3 task_manager.py
-```
-
-3. When asked, enter a deposit amount like `50`.
-4. Notice the result can look wrong (example: `$100` + `$50` becomes `$10050`).
+When asked, enter a deposit amount like `50`.
+Notice the result can look wrong (example: `$100` + `$50` becomes `$10050`).
 
 ## Your debugging task
 
