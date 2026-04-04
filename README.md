@@ -37,7 +37,9 @@ Give Cursor this prompt:
 
 Wait for Cursor to add the logging, then run the program again.
 
+This is how the output of the program will likely look like:
 ![Example of logging output](assets/logging.png)
+Note that since we are talking to a non-deterministic AI, your terminal output may most likely look slightly different!
 
 Select the output in the terminal including the log messages and add it to the Cursor chat.
 Then ask Cursor to break down the reason for the logic error using the log messages.
